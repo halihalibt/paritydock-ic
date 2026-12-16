@@ -1,0 +1,51 @@
+{
+  "ctor": {
+    "params": [],
+    "kwparams": {}
+  },
+  "methods": {
+    "certify": {
+      "params": [
+        [
+          "label",
+          "string"
+        ],
+        [
+          "width",
+          "int"
+        ],
+        [
+          "nodes",
+          [
+            {
+              "$rep": "string"
+            }
+          ]
+        ],
+        [
+          "failures",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "string",
+      "payable": false
+    },
+    "inspect_layout": {
+      "params": [
+        [
+          "owner",
+          "string"
+        ],
+        [
+          "label",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "string"
+    }
+  }
+}

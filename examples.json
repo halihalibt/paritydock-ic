@@ -1,0 +1,4 @@
+[
+  ["RESILIENT", ["stripe", 2, ["Copy of A", "Copy of B", "Bitwise XOR of A and B"], 1]],
+  ["FRAGILE", ["mirror", 2, ["Copy of A", "Copy of A", "Copy of B"], 1]]
+]
